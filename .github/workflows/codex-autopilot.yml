@@ -130,7 +130,7 @@ jobs:
 
       - name: Create or update pull request
         id: cpr
-        uses: peter-evans/create-pull-request@15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8 # v8.1.2
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         with:
           token: ${{ secrets.CODEX_PR_TOKEN || github.token }}
           commit-message: 'chore(codex): autopilot maintenance'
